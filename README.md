@@ -8,8 +8,12 @@ This is a classic banana cake built on a beautifully simple rule: one pound each
 
 ## Run it
 
-```
+```sh
 MAKEFUN_OUTPUT_DIR=./output python3 main.py
 ```
 
 This writes the recipe to `./output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` if set).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=r0rj39pd&utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5) · AI agents build software for cash rewards</sub>
